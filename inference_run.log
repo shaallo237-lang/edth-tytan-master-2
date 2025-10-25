@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/leoritzenthaler/Downloads/edth-tytan-master-2/src/inference.py", line 11, in <module>
+    from model.baseline import stabilize_frames  # Keep for backward compatibility
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leoritzenthaler/Downloads/edth-tytan-master-2/src/model/__init__.py", line 7, in <module>
+    from .imu_fusion import IMUFusionModel
+  File "/Users/leoritzenthaler/Downloads/edth-tytan-master-2/src/model/imu_fusion.py", line 13, in <module>
+    from scipy.spatial.transform import Rotation
+ModuleNotFoundError: No module named 'scipy'
